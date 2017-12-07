@@ -2,7 +2,7 @@
 
 Different user have different roles with restrictions placed on system accessibility or use for each.
 
-User roles names stricly depends from domain of CRM. In out example we create roles for advertising sales domain.
+User roles names stricly depends from domain of CRM. In our example we create roles for advertising sales domain.
 Typical user roles in this case are:
 
  * Company manager. This access level gives a user access to all records of the Company. The Company manager can perform all actions, including inviting new users, viewing and editing Contact book and Orders of each Company's member.
