@@ -1,6 +1,6 @@
 ## Customer contacts 
 
-All contact management features can be access by choosing **Contacts** tab from sidebar
+All contact management features can be accessed by choosing **Contacts** tab from sidebar
 
 ![Contacts](images/contacts/pic1.jpg)
 
@@ -17,7 +17,7 @@ Required fields:
  * Email (Main)
  * Phone (Main)
 
-Also User can add a few Email addresses and Phone numbers specifying them with following different types.
+Also, User can add a few Email addresses and Phone numbers specifying them with following different types.
 
 ![Phones and Emails](images/contacts/pic3.jpg)
 
@@ -32,7 +32,7 @@ Phone number types:
  * Mobile
  * Other
 
-After filling all necessary fields click on the **Submit** button
+After filling all necessary fields click on the **Submit** button.
 
 ![Save contact](images/contacts/pic4.jpg)
 
