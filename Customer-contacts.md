@@ -49,7 +49,7 @@ After filling all necessary fields click on the **Submit** button.
 
 ### Delete a Contact
 
-Contact can be deleted if it is not used in any order 
+Also, contact can be deleted.
 
  In the **Contacts** tab:
  1. Near selected contact, click **Delete** button.
