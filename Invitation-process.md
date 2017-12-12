@@ -2,11 +2,11 @@
 
 ### Add new user
 
-To add new users to the application you have to invite them first. It can be done **Admin/Invite** tab.
+Work with CRM system starts from inviting a user to the system. It can be done by **Admin/Invite** tab.
 
 ![invite user](images/users/pic1.jpg)
 
-Input the email address of the person you want to as your Company teammate.
+Input the email address of the person you want to invite as your Company teammate.
 
 Choose an appropriate option under Role drop-down.
 
@@ -16,13 +16,13 @@ Click **Send** invite button.
 
 ### Invitation management
 
-All invitations for your Company can be viewed online from the Invites page. There are separated into 3 categories:
+All invitations for your Company can be viewed online from the Invites page. Invitation statuses are separated into 3 categories:
 
  * Waiting
  * Registered
  * Expired
 
-You can also cancel an invitation when you click the **Delete** button near the team member you invited.
+You can also cancel an invitation if it`s status is Waiting when you click the **Delete** button near the team member you invited.
 
 ![Invitation list](images/users/pic3.jpg)
 
@@ -32,7 +32,7 @@ Then click on **Delete** button again to confirm the cancellation.
 
 ### Deactivate the User
 
-Company User can be deactivated by the Company manager. For this purpose:
+A User can be deactivated by the Company manager or Manager. For this purpose:
 
  1. Go to **Admin** tab.
  2. Go to **Users** subtab.
@@ -40,13 +40,13 @@ Company User can be deactivated by the Company manager. For this purpose:
 
  ![Deactivation](images/users/pic5.jpg)
 
- 4. Click on **Deactivate** button again on confirm.
+ 4. Click on **Deactivate** button again on confirmation pop up form.
 
  ![Confirm deactivation](images/users/pic6.jpg)
 
 ### Activate the User
 
-Company User can be activated by Company manager with next steps:
+A User can be activated by Company manager or Manager with next steps:
 
  1. Go to **Admin** tab.
  2. Go to **Users** subtab.
@@ -54,7 +54,7 @@ Company User can be activated by Company manager with next steps:
 
 ![Activation](images/users/pic7.jpg)
 
- 4. Click on **Activate** button on confirm.
+ 4. Click on **Activate** button on confirmation pop up form.
 
 ![Confirm activation](images/users/pic8.jpg)
 
